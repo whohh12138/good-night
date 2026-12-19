@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 紧凑描边按钮：清零 Material 默认上下 inset，按字号与缩放自适应高度 -->
+    <style name="Widget.Goodnight.Button.CompactOutlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">36dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingHorizontal">12dp</item>
+        <item name="android:paddingVertical">6dp</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">10dp</item>
+    </style>
+
+    <!-- 紧凑文本按钮：适用于顶部添加、复制命令、添加时间段等操作 -->
+    <style name="Widget.Goodnight.Button.CompactText" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">36dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingHorizontal">10dp</item>
+        <item name="android:paddingVertical">6dp</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">10dp</item>
+    </style>
+
+    <!-- 异常条内嵌轻量动作按钮 -->
+    <style name="Widget.Goodnight.Button.CompactText.Inline">
+        <item name="android:minHeight">32dp</item>
+        <item name="android:paddingHorizontal">8dp</item>
+        <item name="android:paddingVertical">5dp</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <!-- 底部弹窗主操作/关闭按钮：大字体下可随内容增高而不裁切 -->
+    <style name="Widget.Goodnight.Button.SheetAction" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:minHeight">46dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingHorizontal">16dp</item>
+        <item name="android:paddingVertical">10dp</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textSize">14sp</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <!-- 统一状态/标签胶囊：12sp + 关闭额外字体留白，消除不同厂商字体高度差异 -->
+    <style name="Widget.Goodnight.Pill" parent="">
+        <item name="android:background">@drawable/bg_pill_rounded</item>
+        <item name="android:gravity">center</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:paddingHorizontal">8dp</item>
+        <item name="android:paddingVertical">3dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- 激活指引数字步骤圆标：最小 26dp 正圆，支持大字号下自适应扩展 -->
+    <style name="Widget.Goodnight.StepBadge" parent="">
+        <item name="android:minWidth">26dp</item>
+        <item name="android:minHeight">26dp</item>
+        <item name="android:paddingHorizontal">6dp</item>
+        <item name="android:paddingVertical">3dp</item>
+        <item name="android:background">@drawable/bg_pill_rounded</item>
+        <item name="android:backgroundTint">@color/brand_primary</item>
+        <item name="android:gravity">center</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- 应用选择页筛选 Chip -->
+    <style name="Widget.Goodnight.ChoiceChip" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="android:textSize">13sp</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="chipMinHeight">36dp</item>
+        <item name="chipStartPadding">10dp</item>
+        <item name="chipEndPadding">10dp</item>
+    </style>
+</resources>

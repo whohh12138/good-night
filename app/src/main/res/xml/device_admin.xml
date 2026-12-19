@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  设备管理员策略声明。
+  设备所有者（Device Owner）本身不需要这些策略即可调用
+  setPackagesSuspended / setUninstallBlocked 等管控接口，
+  这里仅声明最小集合，避免申请不必要的敏感能力。
+-->
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+        <force-lock />
+    </uses-policies>
+</device-admin>

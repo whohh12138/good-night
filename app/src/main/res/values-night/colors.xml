@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 品牌与主色（深色模式） -->
+    <color name="brand_primary">#FF58A6FF</color>
+    <color name="brand_primary_soft">#FF162742</color>
+    <color name="brand_primary_dark">#FF93C5FD</color>
+
+    <!-- 页面背景与卡片表面 -->
+    <color name="page_background">#FF0F141B</color>
+    <color name="card_surface">#FF181F29</color>
+    <color name="surface_subtle">#FF212A36</color>
+    <color name="divider_line">#FF2B3544</color>
+
+    <!-- 文字层级 -->
+    <color name="text_primary">#FFF3F4F6</color>
+    <color name="text_secondary">#FF9CA3AF</color>
+    <color name="text_tertiary">#FF6B7280</color>
+
+    <!-- 语义状态色 -->
+    <color name="state_ok">#FF3FB950</color>
+    <color name="state_ok_soft">#FF142B1D</color>
+
+    <color name="state_warn">#FFD29922</color>
+    <color name="state_warn_soft">#FF2E2311</color>
+
+    <color name="state_danger">#FFF85149</color>
+    <color name="state_danger_soft">#FF36191A</color>
+</resources>

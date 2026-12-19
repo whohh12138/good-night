@@ -1,0 +1,133 @@
+<resources>
+    <string name="app_name">晚安喵</string>
+    <string name="admin_description">用于管控指定应用的使用</string>
+    <string name="title_pick_app">选择管控应用</string>
+
+    <!-- 通用操作 -->
+    <string name="action_cancel">取消</string>
+    <string name="action_close">关闭</string>
+    <string name="action_remove_control">移除管控</string>
+    <string name="action_retry">重试</string>
+    <string name="action_undo">撤销</string>
+    <string name="action_detail">详情</string>
+    <string name="action_copy">复制</string>
+    <string name="action_add_app">添加应用</string>
+
+    <!-- 顶部最高权限状态卡片 -->
+    <string name="owner_status_active_title">最高权限已激活</string>
+    <string name="owner_status_active_badge">运行中</string>
+    <string name="owner_status_active_summary">当前已管控 %d 个应用</string>
+    <string name="owner_status_inactive_title">最高权限未激活</string>
+    <string name="owner_status_inactive_badge">未激活</string>
+    <string name="owner_status_inactive_summary">需要完成最高权限激活后才可管控应用</string>
+    <string name="action_view_activation_guide">查看激活指引</string>
+
+    <!-- 已管控应用区 -->
+    <string name="section_managed_apps">已管控应用</string>
+    <string name="managed_count_format">%d 个</string>
+    <string name="empty_managed_title">暂未添加管控应用</string>
+    <string name="empty_managed_subtitle">点击此处或右上角添加需要管控的应用</string>
+    <string name="bg_add_app_hint">点击空白区域继续添加应用</string>
+
+    <!-- 应用卡片标签与状态 -->
+    <string name="rule_block_open">完全禁止</string>
+    <string name="rule_block_open_desc">永久冻结应用，使其无法打开</string>
+    <string name="rule_timed_control">3/5 分钟</string>
+    <string name="rule_timed_control_desc">每累计使用 3 分钟冻结，满 5 分钟后打开晚安喵解冻</string>
+    <string name="rule_scheduled_freeze">定时段冻结</string>
+    <string name="rule_scheduled_freeze_desc">在设定的时间段内冻结，时段外打开晚安喵解冻</string>
+    <string name="action_add_time_range">添加时间段</string>
+    <string name="picker_start_time_title">选择冻结开始时间</string>
+    <string name="picker_end_time_title">选择冻结结束时间</string>
+    <string name="msg_same_time_invalid">开始和结束时间不能相同</string>
+    <string name="msg_duplicate_time_range">该时间段已存在</string>
+    <string name="rule_locked_banner">当前应用设置已锁定，不可更改管控方式或移除</string>
+
+    <string name="badge_suspended">已冻结</string>
+    <string name="badge_running">允许打开</string>
+    <string name="badge_watching">计时监听中</string>
+    <string name="badge_not_installed">未安装</string>
+    <string name="badge_status_error">读取失败</string>
+    <string name="badge_locked">已锁定</string>
+    <string name="status_unfreeze_at_short">%s 解冻</string>
+    <string name="status_unfreeze_ready_short">%s 可解冻</string>
+    <string name="badge_timed_cooldown_at">已冻结 · %s 后打开本应用解冻</string>
+    <string name="badge_rule_error">操作异常：%s</string>
+
+    <!-- 顶栏菜单与设备安全区 -->
+    <string name="menu_lock_settings_danger">锁定设置（高危）</string>
+    <string name="menu_lock_settings_has_new">锁定设置（有新增待锁定）</string>
+    <string name="menu_lock_settings_locked">锁定设置（已锁定）</string>
+    <string name="section_device_security">设备与安全设置</string>
+    <string name="item_release_all_title">全部解除冻结</string>
+    <string name="item_owner_activate_title">获取最高权限</string>
+    <string name="item_owner_remove_title">移除最高权限</string>
+
+    <!-- 激活引导弹窗 -->
+    <string name="guide_title">激活最高权限</string>
+    <string name="guide_subtitle">应用不能自行获取最高权限，需在电脑上通过 ADB 执行一次授权命令</string>
+    <string name="guide_step_1_num">1</string>
+    <string name="guide_step_2_num">2</string>
+    <string name="guide_step_3_num">3</string>
+    <string name="guide_step1_title">开启 USB 调试</string>
+    <string name="guide_step1_desc">在手机「开发者选项」中开启「USB 调试」。</string>
+    <string name="guide_step1_xiaomi_tip">小米 / HyperOS 需额外开启独立的「USB 调试（安全设置）」，否则可能出现 Calling identity is not authorized。</string>
+    <string name="guide_step2_title">连接电脑并授权调试</string>
+    <string name="guide_step2_desc">使用数据线连接电脑，并在手机弹窗中点击允许此电脑进行 USB 调试。</string>
+    <string name="guide_step3_title">在电脑终端执行命令</string>
+    <string name="guide_footer_tip">说明：激活最高权限还要求设备满足账号、多用户等系统限制；如遇报错请按具体信息处理，不要仅因权限错误就恢复出厂设置。看到 Success 后回到本页即可生效。</string>
+
+    <!-- 结构化确认弹窗 -->
+    <string name="dialog_lock_settings_title">锁定当前设置</string>
+    <string name="dialog_lock_settings_b1">锁定当前已管控应用的规则：不可更改管控项，也不可移除</string>
+    <string name="dialog_lock_settings_b2">锁定「全部解除冻结」和「移除最高权限」入口</string>
+    <string name="dialog_lock_settings_b3">之后新添加的应用默认未锁定，需再次点击「锁定设置」才会锁定</string>
+    <string name="dialog_lock_settings_next">继续锁定</string>
+
+    <string name="dialog_lock_danger_title">极度危险操作：二次确认锁定</string>
+    <string name="dialog_lock_danger_b1">锁定后手机端不可撤销：已锁定的应用无法再更改或取消管控</string>
+    <string name="dialog_lock_danger_b2">「全部解除冻结」与「移除最高权限」将被彻底锁死，手机端无法再退出最高权限</string>
+    <string name="dialog_lock_danger_b3">请务必确认当前所有管控设置无误后再执行锁定</string>
+    <string name="dialog_lock_danger_confirm">已知晓极度危险，确认锁定</string>
+
+    <string name="dialog_release_all_title">全部解除冻结</string>
+    <string name="dialog_release_all_b1">解冻所有受管控应用并恢复正常打开</string>
+    <string name="dialog_release_all_b2">取消所有 3/5 分钟监听与定时闹钟、恢复时间修改并清空列表</string>
+    <string name="dialog_release_all_confirm">确认解除</string>
+
+    <string name="dialog_remove_owner_title">移除最高权限</string>
+    <string name="dialog_remove_owner_message">将先全部解除冻结，然后移除最高权限。</string>
+    <string name="dialog_remove_owner_confirm">确认移除</string>
+
+    <string name="dialog_error_detail_title">%s 异常详情</string>
+
+    <!-- 应用选择页 -->
+    <string name="search_apps_hint">搜索应用名或包名</string>
+    <string name="filter_user_apps">第三方应用</string>
+    <string name="filter_all_apps">全部可打开应用</string>
+    <string name="filter_managed_apps">已管控</string>
+    <string name="picker_loading">正在扫描已安装应用…</string>
+    <string name="picker_empty">未找到匹配的应用</string>
+    <string name="picker_badge_managed">已管控</string>
+    <string name="picker_badge_locked">已锁定</string>
+    <string name="picker_badge_system">系统</string>
+
+    <!-- 反馈提示（Snackbar / Receiver） -->
+    <string name="msg_adb_copied">ADB 激活命令已复制到剪贴板</string>
+    <string name="msg_activate_first">请先激活最高权限</string>
+    <string name="msg_rule_saved">已更新「%s」的管控规则</string>
+    <string name="msg_rule_removed">已停止管控「%s」</string>
+    <string name="msg_unfrozen_apps">已按时间自动解冻：%s</string>
+    <string name="msg_lock_need_app">至少添加 1 个应用后再锁定</string>
+    <string name="msg_settings_locked">已锁定当前管控设置及相关入口</string>
+    <string name="msg_all_already_locked">当前所有设置均已锁定</string>
+    <string name="msg_rule_locked_blocked">「%s」设置已锁定，不可修改或移除</string>
+    <string name="msg_global_action_locked">设置已锁定，无法执行该操作</string>
+    <string name="msg_release_all_done">已全部解除冻结并清空管控列表</string>
+    <string name="msg_release_partial_fail">部分应用解除冻结失败，请查看各应用异常提示</string>
+    <string name="msg_owner_removed">最高权限已移除</string>
+    <string name="msg_owner_remove_blocked">未能全部解除冻结，未移除最高权限</string>
+    <string name="msg_owner_remove_failed">移除失败：%s</string>
+    <string name="msg_admin_enabled">最高权限管理已启用</string>
+    <string name="msg_admin_disabled">最高权限管理已停用</string>
+</resources>
