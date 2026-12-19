@@ -2,7 +2,7 @@
 
 晚安喵是一款 Android 应用管控工具。可以全时段、按app使用时间，或者定时段禁止打开app。它使用 Android 的设备所有者权限，无需开启无障碍服务。
 
-[下载演示视频（MP4，6 分 44 秒）](./demo.mp4?raw=1) · [给 AI 的安装激活 Skill](./.agents/skills/good-night-install/SKILL.md)
+[下载演示视频（MP4，6 分钟）](./demo.mp4?raw=1) · [给 AI 的安装激活 Skill](./.agents/skills/good-night-install/SKILL.md)
 
 ## 使用限制
 
